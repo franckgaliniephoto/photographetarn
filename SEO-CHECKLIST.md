@@ -11,6 +11,8 @@
 - [x] Mots-clés principaux répartis entre le title, la meta description, le H1 et les H2
 - [x] Toutes les images pourvues d’un attribut `alt` descriptif
 - [x] Coordonnées cohérentes : nom, adresse, téléphone, email
+- [x] Horaires d’ouverture affichés sur la page et déclarés dans les
+      données structurées (`openingHoursSpecification`)
 - [x] Présentation des principales prestations (6 blocs)
 - [x] Explication du déroulement d’une prestation, en 4 étapes
 - [x] Présentation détaillée des zones d’intervention
@@ -51,31 +53,25 @@
 ## Priorité restante : les liens entrants
 
 L’audit classe le netlinking en priorité haute, et c’est le seul point qui ne
-peut pas être réglé depuis le code. Quelques pistes réalistes et gratuites,
-par ordre d’efficacité :
+peut pas être réglé depuis le code : un lien entrant se pose sur un site qui
+ne vous appartient pas, ou sur un compte auquel vous seul avez accès.
 
-1. Ajouter un lien depuis `www.franckgphotographie.fr` vers
-   `photographetarn.fr`, depuis une page réellement consultée.
-2. Renseigner l’adresse du site dans la fiche Google Business Profile, sur
-   Instagram et sur le profil Mariages.net déjà existant.
-3. Demander un lien aux partenaires locaux avec qui vous travaillez déjà :
-   salles de réception, domaines viticoles, traiteurs, fleuristes, wedding
-   planners du Tarn.
-4. Se référencer dans les annuaires professionnels sérieux : chambre de
-   métiers, office de tourisme, associations de commerçants de Saint-Juéry
-   ou d’Albi, FFPMI.
-5. Éviter les achats de liens en masse et les annuaires génériques :
-   inefficaces au mieux, pénalisants au pire.
+Le plan d’action détaillé, avec les URL à contacter et des messages types
+prêts à envoyer, se trouve dans `NETLINKING.md`.
 
 ## Éléments à compléter avec vos informations
 
-- Horaires d’ouverture du studio : leur ajout dans les données structurées
-  (`openingHoursSpecification`) est le complément le plus utile restant. Ils
-  n’ont pas été inventés faute d’information fiable.
-- Coordonnées GPS exactes du studio, pour un bloc `geo`, à relever depuis
-  votre fiche Google Business Profile.
-- Avis clients : ne jamais déclarer de note globale dans les données
-  structurées sans avis réels et vérifiables.
+- Coordonnées GPS exactes du studio, pour un bloc `geo`. À relever sur Google
+  Maps : clic droit sur le point exact du studio, les coordonnées apparaissent
+  en haut du menu et se copient d’un clic. Elles n’ont pas été déduites de
+  l’adresse, une approximation plaçant le point sur la voie plutôt que sur le
+  local.
+- Avis clients : les extraits de la fiche Google Business Profile doivent être
+  fournis tels quels, avec le prénom et le mois de publication. Ils seront
+  affichés comme témoignages, sans balisage `Review` ni `aggregateRating` —
+  Google interdit de baliser en données structurées des avis collectés sur une
+  plateforme tierce, et ignore de toute façon les notes auto-déclarées pour
+  les fiches `LocalBusiness`.
 
 ## Pour aller encore plus loin
 
