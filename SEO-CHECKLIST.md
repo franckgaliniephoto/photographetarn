@@ -1,5 +1,28 @@
 # Checklist SEO locale — PhotographeTarn.fr
 
+## Structure du site
+
+| URL | Cible principale | Volume |
+|---|---|---|
+| `/` | photographe Tarn, photographe Albi | ~1 850 mots |
+| `/photographe-mariage-tarn/` | photographe mariage Tarn | ~1 100 mots |
+| `/photographe-albi/` | photographe Albi | ~770 mots |
+| `/photo-identite-albi/` | photo identité Albi, e-photo ANTS | ~1 020 mots |
+| `/photographe-entreprise-tarn/` | photographe entreprise Tarn | ~900 mots |
+
+Chaque page possède son propre `title`, sa description, son `H1` unique, son
+fil d’Ariane balisé et sa FAQ. Elles sont reliées entre elles et à l’accueil.
+
+Une page ne peut se positionner que sur un nombre limité de requêtes : c’est
+la raison d’être de cette structure. Il ne s’agit pas de dupliquer un même
+contenu, mais de traiter réellement quatre intentions de recherche
+différentes.
+
+**Ne pas créer de page par commune.** « Photographe à Réalmont », « Photographe
+à Puylaurens » et vingt variantes du même texte constituent du contenu
+dupliqué, que Google traite comme tel. Les communes sont déjà couvertes par la
+section « secteurs » de l’accueil.
+
 ## Réalisé dans le site
 
 - [x] Un seul H1 clair : « Photographe dans le Tarn »

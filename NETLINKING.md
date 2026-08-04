@@ -62,7 +62,18 @@ Ces liens sont généralement en `nofollow` : ils ne transmettent pas
 d’autorité directe, mais ils confirment la cohérence de votre identité en
 ligne, ce qui compte pour le référencement local.
 
-### 5. Chambre de Métiers et de l’Artisanat du Tarn
+### 5. Annuaire des photographes habilités de l’ANTS
+
+L’État met à disposition un service officiel de géolocalisation des
+photographes habilités à réaliser l’e-photo :
+
+- <https://passeport.ants.gouv.fr/services/geolocaliser-les-photographes-habilites>
+
+Vérifiez que le studio y figure avec les bonnes coordonnées. C’est une
+citation à très forte crédibilité, et surtout un service réellement utilisé
+par les personnes qui cherchent où faire leur photo d’identité.
+
+### 6. Chambre de Métiers et de l’Artisanat du Tarn
 
 - Site : <https://www.cm-tarn.fr/>
 - Contact : <https://www.cm-tarn.fr/contact/>

@@ -1,6 +1,24 @@
 # PhotographeTarn.fr — version premium
 
-Site vitrine d’une page pour **Franck G. Photographie**, conçu pour être publié gratuitement avec **GitHub Pages** sur le domaine **photographetarn.fr**.
+Site vitrine pour **Franck G. Photographie**, conçu pour être publié gratuitement avec **GitHub Pages** sur le domaine **photographetarn.fr**.
+
+## Pages
+
+| Fichier | URL publiée |
+|---|---|
+| `index.html` | `/` |
+| `photographe-mariage-tarn/index.html` | `/photographe-mariage-tarn/` |
+| `photographe-albi/index.html` | `/photographe-albi/` |
+| `photo-identite-albi/index.html` | `/photo-identite-albi/` |
+| `photographe-entreprise-tarn/index.html` | `/photographe-entreprise-tarn/` |
+
+Chaque sous-page est un fichier HTML autonome : en-tête, pied de page et
+balisage y sont identiques à ceux de l’accueil. En cas de modification du menu
+ou des coordonnées, **pensez à répercuter le changement sur les cinq fichiers**.
+Les horaires et le téléphone apparaissent sur chacun d’eux.
+
+Documents de travail : `SEO-CHECKLIST.md` pour le suivi SEO, `NETLINKING.md`
+pour le plan de liens entrants.
 
 ## Ce qui est inclus
 
