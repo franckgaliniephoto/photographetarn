@@ -38,7 +38,7 @@ C’est l’action la plus rentable, et elle prend cinq minutes.
   - Franck G. Photographie
   - 23 Avenue Germain Téqui, 81160 Saint-Juéry
   - 07 57 81 36 40
-  - Du lundi au vendredi, 9 h – 12 h et 13 h 30 – 18 h
+  - Du lundi au vendredi, 9 h – 12 h et 14 h – 18 h
 - Toute divergence, même une abréviation d’adresse, affaiblit le
   référencement local. C’est le point le plus souvent négligé.
 
